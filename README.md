@@ -35,7 +35,7 @@ ORDER BY id;
 
 ## Evidências da execução
 
-Foram cadastrados cinco jogos com HTTP 200 e recuperados com HTTP 200. Os prints do Postman e as saídas do PowerShell e do MySQL estão na pasta [prints](prints/).
+Foram cadastrados cinco jogos com HTTP 200 e recuperados com HTTP 200. Os prints do Postman e do MySQL estão na pasta [prints](prints/).
 
 - [Cadastros](prints/post.png)
 - [Listagem dos jogos](<prints/get (2).png>)
