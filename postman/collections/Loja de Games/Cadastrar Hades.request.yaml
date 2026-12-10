@@ -1,0 +1,24 @@
+$kind: http-request
+url: "{{baseUrl}}/jogos"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "titulo": "Hades",
+      "genero": "Roguelike",
+      "plataforma": "PC",
+      "preco": 73.99,
+      "quantidade": 12
+    }
+scripts:
+  - type: afterResponse
+    code: |-
+      pm.test('Cadastro retorna 200 e ID gerado', function () {
+          pm.response.to.have.status(200);
+          pm.expect(pm.response.json().id).to.be.a('number');
+      });
+    language: text/javascript
+order: 1000

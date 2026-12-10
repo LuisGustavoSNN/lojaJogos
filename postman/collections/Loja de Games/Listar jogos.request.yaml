@@ -1,0 +1,12 @@
+$kind: http-request
+url: "{{baseUrl}}/jogos"
+method: GET
+scripts:
+  - type: afterResponse
+    code: |-
+      pm.test('Listagem retorna os cinco jogos de exemplo', function () {
+          pm.response.to.have.status(200);
+          pm.expect(pm.response.json().map(jogo => jogo.titulo)).to.include.members(["Hades","Stardew Valley","Celeste","Hollow Knight","Cuphead"]);
+      });
+    language: text/javascript
+order: 6000

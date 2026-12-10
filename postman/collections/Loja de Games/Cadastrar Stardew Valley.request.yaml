@@ -1,0 +1,24 @@
+$kind: http-request
+url: "{{baseUrl}}/jogos"
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "titulo": "Stardew Valley",
+      "genero": "Simulação",
+      "plataforma": "PC",
+      "preco": 24.99,
+      "quantidade": 20
+    }
+scripts:
+  - type: afterResponse
+    code: |-
+      pm.test('Cadastro retorna 200 e ID gerado', function () {
+          pm.response.to.have.status(200);
+          pm.expect(pm.response.json().id).to.be.a('number');
+      });
+    language: text/javascript
+order: 2000

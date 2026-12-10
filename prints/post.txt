@@ -1,0 +1,14 @@
+﻿POST http://127.0.0.1:18080/jogos => HTTP 200
+{"titulo":"Hades","genero":"Roguelike","plataforma":"PC","preco":73.99,"quantidade":12,"id":1}
+
+POST http://127.0.0.1:18080/jogos => HTTP 200
+{"titulo":"Stardew Valley","genero":"Simulação","plataforma":"PC","preco":24.99,"quantidade":20,"id":2}
+
+POST http://127.0.0.1:18080/jogos => HTTP 200
+{"titulo":"Celeste","genero":"Plataforma","plataforma":"Nintendo Switch","preco":36.99,"quantidade":8,"id":3}
+
+POST http://127.0.0.1:18080/jogos => HTTP 200
+{"titulo":"Hollow Knight","genero":"Metroidvania","plataforma":"PlayStation 4","preco":46.9,"quantidade":10,"id":4}
+
+POST http://127.0.0.1:18080/jogos => HTTP 200
+{"titulo":"Cuphead","genero":"Ação","plataforma":"Xbox One","preco":49.95,"quantidade":6,"id":5}

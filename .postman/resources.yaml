@@ -1,0 +1,7 @@
+# Use this workspace to collaborate
+workspace:
+  id: 033d40e2-c24c-41ea-887b-7341d3e83b46
+
+cloudResources:
+  collections:
+    ../postman/collections/Loja de Games: fa2fc0b5-1a4f-4474-ac5a-94bfc35a6d46

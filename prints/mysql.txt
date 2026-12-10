@@ -1,0 +1,12 @@
+﻿MySQL 8.0.46 | Banco loja_jogos_reteste
+SELECT id, titulo, genero, plataforma, preco, quantidade FROM jogos ORDER BY id;
+
++----+----------------+--------------+-----------------+-------+------------+
+| id | titulo         | genero       | plataforma      | preco | quantidade |
++----+----------------+--------------+-----------------+-------+------------+
+|  1 | Hades          | Roguelike    | PC              | 73.99 |         12 |
+|  2 | Stardew Valley | Simulação    | PC              | 24.99 |         20 |
+|  3 | Celeste        | Plataforma   | Nintendo Switch | 36.99 |          8 |
+|  4 | Hollow Knight  | Metroidvania | PlayStation 4   | 46.90 |         10 |
+|  5 | Cuphead        | Ação         | Xbox One        | 49.95 |          6 |
++----+----------------+--------------+-----------------+-------+------------+
